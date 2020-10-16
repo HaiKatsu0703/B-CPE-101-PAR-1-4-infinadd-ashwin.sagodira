@@ -31,7 +31,7 @@ char *infin_add(char const *str, char const *str2)
     }
     return my_revstr(res);
 }
-
+/*
 Test(infin_add, add_a_digit)
 {
     cr_assert_str_eq(infin_add("0", "0"), "0");
@@ -47,4 +47,9 @@ Test(infin_add, five_plus_four)
 {
 	cr_assert_str_eq(infin_add("5", "4"), "9"); 
 }
-
+*/
+int main(int ac, char **av)
+{
+    my_putstr(infin_add(av[1], av[2]));
+    return 0;              
+}

@@ -22,8 +22,12 @@ clean:
 		rm -f *.c~
 		rm -f *.~
 		rm -f *.h~
+		rm -f *.gcno
+		rm -f *.gcda
+		
+all : clean
 
 fclean: clean
-	rm -f $(NAME)
+
 
 re:	fclean all
